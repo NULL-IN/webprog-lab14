@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Головна - Кав'ярня "Aroma"</title>
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <header class="main-header">
+        <a href="index.html" class="logo">Aroma</a>
+        <nav class="main-menu">
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="menu.html">Меню</a></li>
+                <li><a href="price.html">Прайс-лист</a></li>
+                <li><a href="contacts.html">Контакти</a></li>
+                <li><a href="bootstrap-demo.html">Bootstrap 5</a></li>
+            </ul>
+        </nav>
+        
+        <button class="hamburger" aria-label="Меню">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <nav class="mobile-menu">
+            <a href="index.html">Головна</a>
+            <a href="menu.html">Меню</a>
+            <a href="price.html">Прайс-лист</a>
+            <a href="contacts.html">Контакти</a>
+            <a href="bootstrap-demo.html" style="color: #e67e22;">Bootstrap 5</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="features">
+            <div class="feature-card">
+                <h3>Затишок</h3>
+                <p>Неймовірно приємна атмосфера.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Якість</h3>
+                <p>Найкраща швидка кава 100% Арабіка.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Ціна</h3>
+                <p>Доступні ціни для кожного.</p>
+            </div>
+        </section>
+
+        <div class="scroll-down">
+            <span>↓</span>
+        </div>
+
+        <p><a href="#advantages">Перейти до наших переваг ↓</a></p>
+
+        <section class="about-section">
+            <h2>Про нас</h2>
+            <img src="img/interior.jpg" class="float-img" alt="Інтер'єр нашої кав'ярні" width="600">
+            <p>Ми використовуємо лише 100% арабіку та натуральне молоко. Завітайте до нас та відчуйте справжній смак кави.</p>
+            <div style="clear: both;"></div>
+        </section>
+
+        <section class="about-section">
+            <h2>Атмосфера</h2>
+            <p>Подивіться, як ми смажимо каву:</p>
+            <video controls width="560" poster="img/video-cover.jpg">
+                <source src="video/coffee-roasting.mp4" type="video/mp4">
+                Ваш браузер не підтримує відео.
+            </video>
+        </section>
+
+        <section class="about-section">
+            <h2>Музика</h2>
+            <p>Ми граємо приємний джаз:</p>
+            <audio controls>
+                <source src="audio/jazz-background.mp3" type="audio/mpeg">
+                Ваш браузер не підтримує аудіо елемент.
+            </audio>
+        </section>
+
+        <section id="advantages" class="about-section">
+            <h2>Наші переваги</h2>
+            <p>Затишна атмосфера, безкоштовний Wi-Fi та привітний персонал.</p>
+        </section>
+
+        <section class="about-section">
+            <h2>Наші десерти</h2>
+            <div class="catalog">
+                <div class="product-item">
+                    <span class="badge">Sale</span>
+                    <img src="img/cheesecake.jpg" alt="Чізкейк">
+                    <h3>Нью-Йорк Чізкейк</h3>
+                    <p>Ніжний сирний десерт на пісочній основі.</p>
+                    <b>85 грн</b><br>
+                    <button>Замовити</button>
+                </div>
+                <div class="product-item">
+                    <span class="badge">New</span>
+                    <img src="img/muffin.jpg" alt="Мафін">
+                    <h3>Мафін шоколадний</h3>
+                    <p>Зі шматочками бельгійського шоколаду.</p>
+                    <b>50 грн</b><br>
+                    <button>Замовити</button>
+                </div>
+                <div class="product-item">
+                    <span class="badge">Топ</span>
+                    <img src="img/tiramisu.jpg" alt="Тірамісу">
+                    <h3>Тірамісу</h3>
+                    <p>Класичний італійський десерт з кавою.</p>
+                    <b>90 грн</b><br>
+                    <button>Замовити</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Галерея Grid -->
+        <section class="about-section">
+            <h2>Галерея</h2>
+            <div class="gallery">
+                <div class="gallery-item item-1">
+                    <img src="img/interior.jpg" alt="Галерея 1">
+                </div>
+                <div class="gallery-item item-2">
+                    <img src="img/cheesecake.jpg" alt="Галерея 2">
+                </div>
+                <div class="gallery-item item-3">
+                    <img src="img/muffin.jpg" alt="Галерея 3">
+                </div>
+                <div class="gallery-item item-4">
+                    <img src="img/tiramisu.jpg" alt="Галерея 4">
+                </div>
+                <div class="gallery-item item-5">
+                    <img src="img/logo.png" alt="Галерея 5">
+                </div>
+            </div>
+        </section>
+
+        <!-- Відгуки (Swiper Slider) -->
+        <section class="about-section">
+            <h2>Відгуки клієнтів</h2>
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div>
+                            <h2>Олександр</h2>
+                            <p>«Найкраща кава у місті, приємний персонал!»</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <h2>Катерина</h2>
+                            <p>«Чудовий чізкейк, обов'язково повернусь ще.»</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <h2>Максим</h2>
+                            <p>«Атмосфера ідеальна для роботи за ноутбуком.»</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <h2>Анна</h2>
+                            <p>«Швидко, смачно, якісно!»</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Ми в соцмережах:</p>
+        <ul>
+            <li><a href="https://instagram.com/aroma.cafe" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://facebook.com/aroma.cafe" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        </ul>
+        <p>© 2026 Кав'ярня "Aroma". Всі права захищено.</p>
+        <p><a href="#">Вгору ↑</a></p>
+    </footer>
+    <a href="#" class="back-to-top">↑</a>
+</div>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- Ініціалізація Swiper та Меню -->
+<script>
+    // Меню
+    const hamburger = document.querySelector(".hamburger");
+    const mobileMenu = document.querySelector(".mobile-menu");
+
+    if (hamburger && mobileMenu) {
+        hamburger.addEventListener("click", () => {
+            hamburger.classList.toggle("active");
+            mobileMenu.classList.toggle("active");
+            if (mobileMenu.classList.contains("active")) {
+                document.body.style.overflow = "hidden";
+            } else {
+                document.body.style.overflow = "auto";
+            }
+        });
+    }
+
+    // Swiper
+    const swiper = new Swiper(".mySwiper", {
+        loop: true, /* Безкінечна прокрутка */
+        slidesPerView: 1, /* За замовчуванням (мобільний) */
+        spaceBetween: 30, /* Відступ між слайдами */
+        
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+        },
+        
+        pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+        },
+        
+        autoplay: {
+            delay: 2500,
+            disableOnInteraction: false,
+        },
+
+        breakpoints: {
+            640: {
+                slidesPerView: 2, // Планшет
+            },
+            1024: {
+                slidesPerView: 3, // Десктоп
+            },
+        },
+    });
+</script>
+
+</body>
+</html>
